@@ -13,7 +13,7 @@ main:
     url: "#"
     weight: 17
 
-  - name: "Round 3 challenge proposals"
+  - name: "Round 3 challenges"
     parent: "Funding" # Parent name must match exactly
     url: omaib-r3-challenges
     weight: 1
