@@ -28,7 +28,7 @@ social:
 #    link: 'mailto:test@example.org'
   - icon: linkedin
     icon_pack: fab
-    link: https://www.linkedin.com/in/nataliya-tkachenko-phd-b5ab8324/?originalSubdomain=uk
+    link: https://www.linkedin.com/in/nataliya-tkachenko-love-phd-b5ab8324/
 # Link to a PDF of your resume/CV from the About widget.
 # To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
 # - icon: cv
