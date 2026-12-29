@@ -9,6 +9,7 @@
 {{ $show_logo := site.Params.header.navbar.show_logo | default true }}
 {{ $has_logo := fileExists "assets/media/logo.png" | or (fileExists "assets/media/logo.svg") }}
 {{ $logo := "" }}
+{{ $mark := (resources.Get "media/icon.png").Resize "100x" }}
 {{ if $has_logo }}
   {{ $logo = (partial "functions/get_logo" (dict "constraint" "max_height" "size" 70)) }}
 {{ end }}
@@ -25,7 +26,8 @@
             {{with site.Params.header.image.width}}width="{{.}}"{{end}}
             {{with site.Params.header.image.height}}height="{{.}}"{{end}}>
           {{- else -}}
-            {{- site.Title -}}
+            <img src="{{ $mark.RelPermalink }}" class="ukomain-mark" alt="">
+            <span title="{{ site.Title }}">UKOMAIN</span>
           {{- end -}}
         </a>
       </div>
@@ -46,7 +48,8 @@
           {{with site.Params.header.image.width}}width="{{.}}"{{end}}
           {{with site.Params.header.image.height}}height="{{.}}"{{end}}>
         {{- else -}}
-          {{- site.Title -}}
+          <img src="{{ $mark.RelPermalink }}" class="ukomain-mark" alt="">
+          <span title="{{ site.Title }}">UKOMAIN</span>
         {{- end -}}
         </a>
       </div>
@@ -235,6 +238,16 @@
     (function () {
       var nav = document.getElementById('navbar-main');
       if (!nav) return;
+
+      // Touch browsers can synthesise mouse events before a tap. Leave the tap
+      // to Bootstrap so the theme's delayed hover handler cannot close the menu.
+      function skipTouchHover(event) {
+        if (event.sourceCapabilities ? event.sourceCapabilities.firesTouchEvents : window.matchMedia('(hover: none)').matches) {
+          event.stopPropagation();
+        }
+      }
+      nav.addEventListener('mouseover', skipTouchHover);
+      nav.addEventListener('mouseout', skipTouchHover);
 
       function place(item) {
         var submenu = item.querySelector('.dropdown-menu');

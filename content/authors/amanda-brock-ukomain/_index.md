@@ -4,7 +4,8 @@ title: Amanda Brock
 
 # Username (this should match the folder name)
 authors:
-- amanda-brock
+- amanda-brock-ukomain
+slug: amanda-brock-ukomain
 
 # Is this the primary user of the site?
 superuser: false

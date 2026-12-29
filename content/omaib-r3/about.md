@@ -8,8 +8,15 @@ design:
   columns: '1'
 ---
 
+> [**View the 2 selected challenges →**](/omaib-r3-challenges/)
+>
+> Challenge proposals and sandpit applications have closed. Funding decisions are due by **19 February 2027**.
+>
+> **For selected participants** · Online preparation on 15 January 2027 and the Sheffield sandpit on 21–22 January. Shortlisted teams must submit final proposals and costings by 16:00 UK time on 5 February 2027.
+>
+> [View projects from Rounds 1 and 2](/omaib/#projects)
 
-### UKOMAIN Funding Call 2026: Challenge-led Open Multimodal AI Benchmark (OMAIB-R3)
+### Round 3 funding and timetable
 
 
 - Total funding: £200,000
@@ -17,9 +24,9 @@ design:
 - Official launch: 29 September 2026
 - Briefing webinar: [slides](https://multimodalai.github.io/files/OMAIB-R3-briefing-slides.pdf), [video recording](https://youtu.be/7DxYBFDPM74)
 - [Call for proposals (Full Document)](https://docs.google.com/document/d/1fVzXvcdsbOGKJTW2_8a00Rnp5tfaisoAkC86C8XqmyA/edit?usp=sharing): Last updated on 7 October 2026
-- [Challenge proposal deadline:](https://forms.gle/zgMfoM68AiF7mvWz8) 16:00 UK time, 6 November 2026
+- Challenge proposal deadline: 16:00 UK time, 6 November 2026
 - [Selected challenges announced:](https://multimodalai.github.io/omaib-r3-challenges/) 20 November 2026
-- **[Sandpit application deadline:](https://forms.gle/ugpbMWuuMNY1TLL28) 11 December 2026, 16:00**
+- **Sandpit application deadline: 11 December 2026, 16:00**
 - **Sandpit: 21–22 January 2027, Sheffield**
 
 
@@ -29,9 +36,9 @@ For any questions regarding the call, please email us at [omaib-ukomain-group@sh
 
 ---
 
-The UK Open Multimodal AI Network (UKOMAIN) invites [challenge proposals](https://forms.gle/zgMfoM68AiF7mvWz8) **from real-world problem owners,** followed by **applications from researchers to attend a collaborative sandpit** to co-design, develop, and pitch innovative project ideas for funding. Selected sandpit teams will receive funding to build open benchmarks that help the community develop and compare solutions to measure progress.
+The UK Open Multimodal AI Network (UKOMAIN) invited challenge proposals from organisations with real-world problems, followed by applications from researchers to attend a collaborative sandpit. Teams at the sandpit will compete for funding to build open benchmarks that help the community compare solutions and measure progress.
 
-Open Multimodal AI Benchmark (OMAIB) supports open, interdisciplinary and deployment-centric multimodal AI. We define multimodal AI broadly as the integration of two or more types of data, including images, text, time series, graphs, tabular, spatial, sensor and omics data. Round 3 will select up to **four challenges** and fund up to **four benchmark-development projects.** A selected challenge may have no or multiple projects funded.
+Open Multimodal AI Benchmark (OMAIB) supports open, interdisciplinary and deployment-centric multimodal AI. We define multimodal AI broadly as the integration of two or more types of data, including images, text, time series, graphs, tabular, spatial, sensor and omics data. UKOMAIN selected **two challenges** and may fund up to **four benchmark-development projects** in Round 3. A selected challenge may have no or multiple projects funded.
 
 **Online briefing:** A briefing webinar was held on 6 October 2026, 12:00–13:00 UK time, to introduce the key features of the round and answer community questions. [Video recording now available](https://youtu.be/7DxYBFDPM74). 
 
@@ -41,24 +48,26 @@ Open Multimodal AI Benchmark (OMAIB) supports open, interdisciplinary and deploy
 
 - **Official call and challenge proposal form opens:** 29 September 2026
 - [**Briefing webinar for both audiences (recorded):**](https://youtu.be/7DxYBFDPM74) 6 October 2026, 12:00–13:00 UK time
-- [**Challenge proposal deadline:**](https://forms.gle/zgMfoM68AiF7mvWz8) **6 November 2026, 16:00**
-- [Selected challenges announced;](https://multimodalai.github.io/omaib-r3-challenges/) [sandpit applications open:](https://forms.gle/ugpbMWuuMNY1TLL28) 20 November 2026
-- [**Sandpit application deadline**](https://forms.gle/ugpbMWuuMNY1TLL28) **11 December 2026, 16:00**
+- **Challenge proposal deadline:** **6 November 2026, 16:00**
+- [Selected challenges announced](/omaib-r3-challenges/) and sandpit applications opened on 20 November 2026
+- **Sandpit application deadline** **11 December 2026, 16:00**
 - Sandpit participant decisions: By 18 December 2026
-- **Online preparation session for selected sandpit participants: 15 January, 2027, 12:00-13:00**
+- **Online preparation session for selected sandpit participants: 15 January 2027, 12:00–13:00**
 - Sandpit, Sheffield: 21 January 2027, 11:00 – 22 January 2027, 16:00 
 - Finalised project proposals and costings for shortlisted teams: 5 February 2027, 16:00
 - **Funding decisions:** By 19 February 2027
 - **Project start date:** Latest by 1 April 2027
 
 ---
-### 📌 Who Can Apply
+### Eligibility and participation
+
+The following guidance and FAQs are from the original call. The application deadlines above have passed.
 
 **Challenge owners**
 
 We welcome companies, national laboratories, research institutes, charities, NHS and care providers, public bodies, regulators, standards bodies, Catapults and other organisations with a real-world problem. Universities and university-hosted facilities are also welcome where they hold a genuine problem and relevant resources. An existing UKOMAIN partnership is not required; overseas organisations may apply with an accountable UK-based co-owner. Challenge proposals should identify real-world users or beneficiaries and explain the owner’s practical responsibility for, or involvement in, the problem, beyond a research interest in it.
 
-Complete the [challenge proposal Google Form](https://forms.gle/zgMfoM68AiF7mvWz8) by **16:00 on 6 November 2026.** Short answers about the problem, data, benefit, expertise sought, and your involvement are sufficient. Complete the designated public fields ready for publication, with permission to use them as the selected challenge brief. 
+The deadline for challenge proposals was 16:00 UK time on 6 November 2026.
 
 **Sandpit applicants and funded teams**
 
@@ -109,16 +118,10 @@ _**Updated: 7 October 2026 - These answers provide practical guidance alongside 
 
 ---
 
-### Previous funding call and outcomes
+### Previous calls and outcomes
 
-Round 1 funding call: The first round of the OMAIB call is available at https://multimodalai.github.io/omaib-r1/
-
-👉[View the projects funded](https://multimodalai.github.io/omaib-projects-r1/)
-
-
-Round 2 funding call: The second round of the OMAIB call is available at https://multimodalai.github.io/omaib-r2/
-
-👉[View the projects funded](https://multimodalai.github.io/omaib-projects-r2/)
+- Round 1 · [Four funded projects](/omaib-projects-r1/) · [Call archive](/omaib-r1/)
+- Round 2 · [Seven funded projects](/omaib-projects-r2/) · [Call archive](/omaib-r2/)
 
 ---
 
@@ -127,7 +130,7 @@ Round 2 funding call: The second round of the OMAIB call is available at https:/
 - [About UKOMAIN](https://multimodalai.github.io/)  
 - [LinkedIn](https://www.linkedin.com/company/ukomain)
 - [YouTube](https://www.youtube.com/@UKMultimodalAI)
-- [Mailing List](https://groups.google.com/a/sheffield.ac.uk/g/multimodal-ai-community-group)
+- [UKOMAIN News](https://www.linkedin.com/newsletters/ukomain-news-7406633621865938944/)
 
 ---
 

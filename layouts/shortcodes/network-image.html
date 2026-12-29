@@ -1,0 +1,12 @@
+{{/* Reuse the workshop's published group photo and the network's original artwork. */}}
+{{ if eq (.Get 0) "workshop" }}
+  {{ $workshop := site.GetPage "/multimodalai26" }}
+  {{ $image := ($workshop.Resources.GetMatch "media/group.JPG").Resize "1560x webp q84" }}
+  <a href="/multimodalai26/" class="network-photo">
+    <img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="Participants at the Fourth Workshop on Multimodal AI" fetchpriority="high">
+    <span>MultimodalAI’26 · London <span aria-hidden="true">→</span></span>
+  </a>
+{{ else }}
+  {{ $image := (resources.Get "media/sliderv1.png").Resize "1000x webp q86" }}
+  <img class="network-art" src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="">
+{{ end }}

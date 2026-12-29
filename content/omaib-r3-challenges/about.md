@@ -1,25 +1,32 @@
 ---
-title: Open Multimodal AI Benchmark - Challenge Proposals
-subtitle: UKOMAIN Call for Proposals Round 3
+title: OMAIB Round 3 challenges
+subtitle: Open Multimodal AI Benchmark
 widget: blank
 headless: true
 weight: 10
 design:
   columns: '1'
+  css_class: benchmark-detail
 ---
-UKOMAIN has selected two challenges for OMAIB Round 3 and invites [applications to the sandpit](https://forms.gle/ugpbMWuuMNY1TLL28) in Sheffield on **21–22 January 2027**, where participants will form teams and develop proposals for open multimodal AI benchmarks.
 
-We are seeking complementary expertise for:
+UKOMAIN has selected two challenges for Round 3 of the [Open Multimodal AI Benchmark](/omaib/). At the **Sheffield sandpit on 21–22 January 2027**, participants will form teams and develop proposals for open benchmarks. **Sandpit applications closed on 11 December 2026.**
 
-- Deep-ocean seafloor mapping, with the National Oceanography Centre (NOC): evaluating AI using sonar, underwater imagery and vehicle sensor data. Relevant expertise includes multimodal learning, acoustic data processing, data engineering, uncertainty quantification and efficient embedded computing.
-- Antibody–antigen prediction reliability, with Oxford Protein Informatics Group (OPIG), University of Oxford: assessing which binding predictions can be trusted, including identifying incorrect poses and false positives. Relevant expertise includes structural biology, bioinformatics, protein design, software engineering, and AI evaluation and calibration.
+## Deep-ocean seafloor mapping
 
-[Read the selected challenge briefs.](https://docs.google.com/document/d/1loB9RS3UKkbPzHo9eST3OH307V-puBS3ob2PCFsagJ4/edit?usp=sharing)
+**National Oceanography Centre (NOC)**
 
-We welcome UK-based researchers, engineers and domain specialists who can make a clear contribution to at least one challenge, including early-career researchers and suitably experienced students. Relevant expertise from other fields is welcome. Apply individually; attendance on both days in person is required.
+How can we evaluate AI that combines sonar, underwater imagery and vehicle sensor data to map the seafloor? The challenge brings together multimodal learning, acoustic data processing, data engineering, uncertainty quantification and efficient computing on board underwater vehicles.
 
-Up to £50,000 per project (80% FEC) is available competitively for benchmark development. UKOMAIN will cover reasonable UK travel, accommodation and subsistence for selected participants.
+## Reliability of antibody–antigen predictions
 
-**Apply by 11 December 2026, 16:00 UK time** via the [Sandpit application form.](https://forms.gle/ugpbMWuuMNY1TLL28) Please read the [full call document](https://docs.google.com/document/d/1fVzXvcdsbOGKJTW2_8a00Rnp5tfaisoAkC86C8XqmyA/edit?usp=sharing) for eligibility, funding conditions and participation requirements.
+**Oxford Protein Informatics Group (OPIG), University of Oxford**
 
-Please share this opportunity with colleagues whose expertise could contribute to either challenge.
+Which predictions of antibody–antigen binding can be trusted? The challenge includes identifying false positives and incorrect predictions of how the two molecules fit together. It draws on structural biology, bioinformatics, protein design, software engineering and AI evaluation and calibration.
+
+[Read the selected challenge briefs](https://docs.google.com/document/d/1loB9RS3UKkbPzHo9eST3OH307V-puBS3ob2PCFsagJ4/edit?usp=sharing)
+
+## Funding and next steps
+
+UKOMAIN will consider proposals for up to £50,000 per project at 80% of full economic cost. Shortlisted teams must submit final proposals and costings by **16:00 UK time on 5 February 2027**.
+
+[Round 3 timetable and funding conditions](/omaib-r3/) · [Full call document](https://docs.google.com/document/d/1fVzXvcdsbOGKJTW2_8a00Rnp5tfaisoAkC86C8XqmyA/edit?usp=sharing) · [Email the OMAIB team](mailto:omaib-ukomain-group@sheffield.ac.uk)

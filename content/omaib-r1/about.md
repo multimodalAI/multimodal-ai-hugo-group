@@ -8,13 +8,15 @@ design:
   columns: '1'
 ---
 
+> [**View the 4 funded projects →**](/omaib-projects-r1/)
+>
+> Applications have closed. The original call is archived below.
 
 ### UKOMAIN Funding Call 2025: Open Multimodal AI Benchmark (OMAIB-R1)
 
-- **Expression of Interest** - [Submit here by **16:00, 24 September 2025**](https://forms.gle/FC6WdzP3JTdCN6fSA)
 - OMAIB GitHub Discussion Board - [View now](https://github.com/multimodalAI/omaib/discussions)
 - [Call document](https://docs.google.com/document/d/1T_ZJT6QrcKrfEPgerwI9ZokVyo2xwnuaOEJFmmzoG88/edit?usp=sharing): Last updated on 12 July 2025  
-- Funding available: £160,000 total; up to £40,000 per project
+- Original funding allocation: £160,000 total; up to £40,000 per project
 <!-- - **Talk/pitch opportunity:** Submit an abstract for [MultimodalAI’25](https://multimodalai.github.io/multimodalai25/) (16–17 Sept) by **15 July 2025** – [Submit here](https://forms.gle/82gbPCu5tBkCm8i29) -->
 
 ---
@@ -53,7 +55,6 @@ UK-based academic researchers eligible for EPSRC funding may apply. Fixed-term r
 
 - 📄 [Call for Proposals (Full Document)](https://docs.google.com/document/d/1T_ZJT6QrcKrfEPgerwI9ZokVyo2xwnuaOEJFmmzoG88/edit?usp=sharing) *(Last updated: 12 July 2025)*
 - 🗓️ Webinar (11 July 2025): [Q&A](https://docs.google.com/document/d/1dpI5OrDR7pVRq1F7LKekHdX9Qk6kNGH5/edit?usp=sharing&ouid=101520875600728785368&rtpof=true&sd=true), [Slides](https://multimodalai.github.io/files/OMAIB-LaunchWebinar-11July2025-Slides.pdf), [View recording](https://youtu.be/k0mwWSkJgJ4?si=6ozDwb_t8YuAREgI)
-- 📑 Expression of Interest form available: [Sumbit here](https://forms.gle/FC6WdzP3JTdCN6fSA)
 - 📬 Contact: [ukomain.contact@gmail.com](mailto:ukomain.contact@gmail.com)
 
 ---
@@ -139,9 +140,10 @@ For further details, please refer to the full call document provided above.
 
 ### ✅ Learn More
 
+- [Round 1 funded projects](/omaib-projects-r1/) · [Explore OMAIB](/omaib/)
 - [About UKOMAIN](https://multimodalai.github.io/)  
 - [LinkedIn](https://www.linkedin.com/company/ukomain)  
-- [Mailing List](https://groups.google.com/a/sheffield.ac.uk/g/multimodal-ai-community-group)
+- [UKOMAIN News](https://www.linkedin.com/newsletters/ukomain-news-7406633621865938944/)
 
 ---
 

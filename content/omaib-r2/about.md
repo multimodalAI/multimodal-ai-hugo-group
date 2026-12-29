@@ -8,14 +8,16 @@ design:
   columns: '1'
 ---
 
+> [**View the 7 funded projects →**](/omaib-projects-r2/)
+>
+> Applications have closed. The original call is archived below.
 
 ### UKOMAIN Funding Call 2026: Open Multimodal AI Benchmark (OMAIB-R2)
 
-- **Expression of Interest** - [Submit here by **16:00, 7 May 2026**](https://forms.gle/EaTFer4H1zGHEqKd6)
 - [Call for Proposals (Full Document)](https://docs.google.com/document/d/1tR-SoS-CA0kkk4FOuqIbOebCADMeBNze47QOL6M_cQk/edit?usp=sharing): Last updated on 10 April 2026
-- Funding available: £320,000 total; up to £40,000 per project 
+- Original funding allocation: £320,000 total; up to £40,000 per project
 - Online briefing: [slides](https://multimodalai.github.io/files/OMAIB-R2-Briefing-Slides.pdf), [video recording](https://youtu.be/IayqW03HO4Q?t=817)
-- [OMAIB-R1: Projects Overview](https://multimodalai.github.io/omaib-projects/)
+- [OMAIB-R1: Projects Overview](https://multimodalai.github.io/omaib-projects-r1/)
 
 For any questions regarding the call, please email us at [omaib-ukomain-group@sheffield.ac.uk](mailto:omaib-ukomain-group@sheffield.ac.uk).
 
@@ -59,7 +61,7 @@ In addition to the typical eligibility above, proposals must meet the following 
 
 **Round 1 funding call:** The first round of the OMAIB call is available at https://multimodalai.github.io/omaib-r1/.
 
-**Projects funded in Round 1:** Summaries of the four projects funded in the first round of the OMAIB call are available at https://multimodalai.github.io/omaib-projects/.
+[Read the four Round 1 project summaries](/omaib-projects-r1/).
 
 ---
 
@@ -139,10 +141,11 @@ For further details, please refer to the full call document provided above.
 
 ### ✅ Learn More
 
+- [Round 2 funded projects](/omaib-projects-r2/) · [Explore OMAIB](/omaib/)
 - [About UKOMAIN](https://multimodalai.github.io/)  
 - [LinkedIn](https://www.linkedin.com/company/ukomain)
 - [YouTube](https://www.youtube.com/@UKMultimodalAI)
-- [Mailing List](https://groups.google.com/a/sheffield.ac.uk/g/multimodal-ai-community-group)
+- [UKOMAIN News](https://www.linkedin.com/newsletters/ukomain-news-7406633621865938944/)
 
 ---
 

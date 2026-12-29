@@ -17,8 +17,8 @@ marketing:
   seo:
     site_type: Organization
     local_business_type: ''
-    org_name: 'Unleashing the Potential of Multimodal AI'
-    description: 'Unleashing the Potential of Multimodal AI'
+    org_name: 'UK Open Multimodal AI Network (UKOMAIN)'
+    description: 'UKOMAIN connects researchers, industry and policymakers through the Open Multimodal AI Benchmark (OMAIB), Interest Groups, workshops and hackathons.'
     twitter: 'MultimodalAI_UK'
   analytics:
     google_analytics: 'G-5K2K2GHWHQ'

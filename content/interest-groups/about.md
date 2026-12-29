@@ -8,7 +8,7 @@ design:
   columns: '1'
 ---
 
-[Sign up](https://docs.google.com/forms/d/e/1FAIpQLSfj_YOm6nXXlj-ea3GgINfLX2JU_6orCB0XCcL_3w-5WBwOdw/viewform) now to join one or more of the 12 UKOMAIN Interest Groups and express your interest in leadership opportunities.
+[Sign up](https://docs.google.com/forms/d/e/1FAIpQLSfj_YOm6nXXlj-ea3GgINfLX2JU_6orCB0XCcL_3w-5WBwOdw/viewform) to join one or more UKOMAIN Interest Groups or express interest in a leadership role.
 
 ---
 
@@ -18,7 +18,7 @@ Membership is open to anyone interested in multimodal AI. Each IG aims to develo
 
 ## Our Interest Groups
 
-The following Interest Groups are currently active within UKOMAIN and are organised into two categories::
+Our active groups cover engineering challenges and the wider multimodal AI community.
 
 **TERC-aligned Interest Groups**
 

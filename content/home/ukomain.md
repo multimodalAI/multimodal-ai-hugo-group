@@ -1,90 +1,42 @@
 ---
-# A Demo section created with the Blank widget.
-# Any elements can be added in the body: https://wowchemy.com/docs/writing-markdown-latex/
-# Add more sections by duplicating this file and customizing to your requirements.
 widget: blank
-headless: true # This file represents a page section.
-
-weight: 10 # Order that this section will appear.
-title:
-hero_media: 
+headless: true
+weight: 10
 design:
-  # Choose how many columns the section has. Valid values: 1 or 2.
   columns: '1'
-  # Add custom styles
-  css_style:
-  css_class:
+  css_class: network-overview
 ---
 
-> **Latest News from UKOMAIN**
+<div class="network-feature">
+  <div>
+    <h2>Open Multimodal AI Benchmark (OMAIB)</h2>
+    <p>How well does a robot’s performance in simulation predict what it will do in the real world? Can AI help make exam questions more accessible without changing what they test?</p>
+    <p>These are two of the questions behind the <strong>11 projects</strong> funded in the first two rounds. Round 3 starts with two challenges set by partners in ocean science and protein research.</p>
+    <a class="network-link" href="/omaib/#projects">Browse all 11 projects <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="network-routes">
+    <a href="/omaib-r3-challenges/"><strong>Round 3 · Selected challenges</strong><span>Deep-ocean mapping and antibody binding</span></a>
+    <a href="/omaib-projects-r2/"><strong>Round 2 · Seven funded projects</strong><span>From exam accessibility to solar materials</span></a>
+    <a href="/omaib-projects-r1/"><strong>Round 1 · Four funded projects</strong><span>Intensive care, housing, driving and robotics</span></a>
+  </div>
+</div>
 
+## What’s happening
 
-- The OMAIB Round 3 challenges have now been announced! Explore the challenges and discover opportunities to develop innovative multimodal AI solutions addressing real-world problems.👉 [View challenges](https://multimodalai.github.io/omaib-r3-challenges/)
-- OMAIB Round 3 Sandpit applications are now open! Apply by **11 December 2026, 16:00** for an opportunity to collaborate and develop innovative multimodal AI solutions addressing real-world challenges. 👉 [Apply now](https://forms.gle/ugpbMWuuMNY1TLL28)
-- Challenge-led Open Multimodal AI Benchmark has now launched, with up to £50,000 per project for up to four projects. Challenge proposals from real-world problem owners close at 16:00 UK time on 6 November 2026. [ Briefing webinar recording](https://youtu.be/7DxYBFDPM74) and [slides](https://multimodalai.github.io/files/OMAIB-R3-briefing-slides.pdf) are now available. [Submit your challenge proposal now.](https://forms.gle/zgMfoM68AiF7mvWz8)
-- Seven Interest Groups are now active across TERC-aligned and community-focused categories, with Leads and Co-Leads appointed for each group. 👉 [More information](https://multimodalai.github.io/interest-groups/)
-- Preparations are underway for the Fifth Multimodal AI Workshop, provisionally scheduled for 24–25 June 2027 in London. Further details will be shared with the community soon.
-- UKOMAIN Interest Groups — Join a focused community and help shape tangible outputs in multimodal AI. 👉 [Sign up here](https://forms.gle/NvS4dd2jZTbwazEc6)  
+- **[OMAIB Round 3 sandpit](/omaib-r3-challenges/) · 21–22 January 2027, Sheffield.** Selected participants will form teams and develop benchmark proposals. Applications have closed.
+- **Fifth Workshop on Multimodal AI (MultimodalAI’27) · 24–25 June 2027, London.** Follow [UKOMAIN News](https://www.linkedin.com/newsletters/ukomain-news-7406633621865938944/) for updates or explore the [2026 programme](/multimodalai26/#programme).
+- **[UKOMAIN Interest Groups](/interest-groups/).** Meet the groups and their leads, or [sign up](https://forms.gle/NvS4dd2jZTbwazEc6) to take part.
 
+## About UKOMAIN
 
----
+The University of Sheffield, University College London (UCL) and the University of Glasgow work together to deliver UKOMAIN, with [£1.82 million in funding from EPSRC](https://gtr.ukri.org/find-research-and-innovation/project/4ae9d5f2-0a9c-488b-987b-0d4b634fc103). We connect people across the eight areas of [Tomorrow’s Engineering Research Challenges](https://www.ukri.org/publications/tomorrows-engineering-research-challenges/). Our workshops, hackathons and Interest Groups bring people with practical problems together with those who develop AI methods, datasets and software.
 
-### Welcome to the UK Open Multimodal AI Network
+[Watch our midpoint review](https://www.youtube.com/watch?v=mN4WGduEx7Q) · [Explore the multimodal AI landscape](/multimodal-ai-landscape/) · [Network summary (PDF)](/files/UKOMAIN-Network-Summary.pdf) · [UKRI announcement](https://www.ukri.org/news/tackling-tomorrows-engineering-research-challenges/)
 
-The UK Open Multimodal AI Network (UKOMAIN) is a national initiative funded by the [Engineering and Physical Sciences Research Council (EPSRC)](https://www.ukri.org/councils/epsrc/) with a total grant of £1.8 million. Our mission is to advance multimodal artificial intelligence (AI) by integrating diverse data types—such as text, images, and sound—to tackle scientific and engineering challenges and create a sustainable future.
+## Stay connected
 
-UKOMAIN connects researchers, industry partners, and policymakers across eight [Tomorrow’s Engineering Research Challenges (TERCs)](https://www.ukri.org/publications/tomorrows-engineering-research-challenges/)—ranging from health and wellbeing, transportation systems, and robotics to materials discovery, space research, nature-based engineering, global engineering solutions, and responsible engineering—to foster collaboration, innovation, and real-world impact. Follow our [UKOMAIN LinkedIn page](https://www.linkedin.com/company/ukomain) for the latest updates and opportunities or subscribe to our [Multimodal AI Community mailing list](https://groups.google.com/a/sheffield.ac.uk/g/multimodal-ai-community-group).
+Follow UKOMAIN on [LinkedIn](https://www.linkedin.com/company/ukomain) and [YouTube](https://www.youtube.com/@UKMultimodalAI), subscribe to [UKOMAIN News](https://www.linkedin.com/newsletters/ukomain-news-7406633621865938944/) or [join an Interest Group](/interest-groups/) to receive community updates by email. For mailing-list enquiries, [contact us](#contact).
 
-🔗 **Further reading**:
-- [Multimodal AI Landscape explorer](https://multimodalai.github.io/multimodal-ai-landscape/) 
-- [UKOMAIN Newsletter](https://www.linkedin.com/newsletters/ukomain-news-7406633621865938944/)
-- [UKRI official announcement](https://www.ukri.org/news/tackling-tomorrows-engineering-research-challenges/)  
-- [UKOMAIN Network Summary (PDF)](https://multimodalai.github.io/files/UKOMAIN-Network-Summary.pdf)
+[Share a news item or suggestion](https://forms.gle/BqjqyiqNMwaQTMEs8) for the newsletter, including events, vacancies, collaboration opportunities and research highlights. The form may require a Google sign-in.
 
-<!-- ---
-
-### 🔔 Key Events & Opportunities
-- [MultimodalAIForum'26](https://multimodalai.github.io/multimodalai-forum26/) — **11th March**. More details will be shared with the community soon — stay tuned!
-- [Fourth Workshop on Multimodal AI](https://multimodalai.github.io/multimodalai26/) — **11th and 12th June**. 📍**UCL East Campus, One Pool Street, London, UK**. More details will be shared with the community soon — stay tuned! -->
-
-
-
-
----
-
-### Key Activities
-Our network supports a wide range of activities to promote interdisciplinary collaboration and open research, including:
-- **Funding**: Supporting small-scale, high-impact feasibility studies through competitive funding calls.
-- **Knowledge Exchange**: Hosting workshops, hackathons, and training sessions to empower early career researchers and promote skill development.
-- **Community Building**: Establishing a vibrant ecosystem with stakeholders from academia, industry, and policy sectors.
-- **Open Research**: Sharing data, software, and models under open science principles to maximise accessibility and impact.
-- **Industry and Policy Engagement**: Collaborating with industry and policymakers to ensure our research aligns with real-world needs and informs policy development.
-
----
-
-### Stay Connected
-Join our growing community and stay updated on the latest developments, opportunities, and events in multimodal AI!
-
-- **Follow us on LinkedIn**: [UK Open Multimodal AI Network](https://www.linkedin.com/company/ukomain)
-- **Subscribe to our mailing list**: [Multimodal AI Community](https://groups.google.com/a/sheffield.ac.uk/g/multimodal-ai-community-group)
-- **Subscribe to our YouTube channel**: [UKOMAIN YouTube](https://www.youtube.com/@UKMultimodalAI)
-
----
-
-### Share Your News with the Community
-Do you have an upcoming event, collaboration opportunity, open position, funding success, or research highlight related to multimodal AI or Tomorrow’s Engineering Research Challenges (TERCs) that you’d like us to feature in a future UKOMAIN newsletter? 
-
-Please share your item via our short [Google Form](https://forms.gle/BqjqyiqNMwaQTMEs8) which helps us curate and present submissions consistently. We also welcome brief comments or suggestions for future UKOMAIN activities through the same form.
-To help us capture UKOMAIN’s wider impact, we also particularly welcome private notifications of successful grants or major research outcomes that UKOMAIN activities or connections have helped enable. These can be shared directly with us at [ukomain.contact@gmail.com](mailto:ukomain.contact@gmail.com) and do not need to be submitted via the form.
-
----
-
-### Get Involved
-Explore how you can be part of UKOMAIN:
-- **Collaborate** with leading researchers, industry partners, and policymakers.  
-- **Attend** our workshops, seminars, and training sessions.  
-- **Access** cutting-edge open research resources, including data, software, and tools.  
-- **Apply** for funding opportunities to support impactful research projects.
-
-Let’s shape the future of multimodal AI together!
-
+Has a UKOMAIN connection led to a grant or research outcome? You can tell us privately at [ukomain.contact@gmail.com](mailto:ukomain.contact@gmail.com).

@@ -18,7 +18,7 @@ role: Co-Lead | Lecturer & Research Lead at Data Science, AI and Modelling Centr
 # Organizations/Affiliations
 organizations:
 - name: DAIM, University of Hull
-  url: "[https://www.hull.ac.uk/](https://www.hull.ac.uk/research/centres/centre-of-excellence-for-data-science-artificial-intelligence-and-modelling)"
+  url: "https://www.hull.ac.uk/research/centres/centre-of-excellence-for-data-science-artificial-intelligence-and-modelling"
 
 social:
 #  - icon: envelope
